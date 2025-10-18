@@ -3,6 +3,7 @@ from routers.text_to_image import router as text_to_image_router
 from routers.text_to_video import router as text_to_video_router
 from routers.image_to_video import router as image_to_video_router
 from routers.ad_ideas import router as ad_ideas_router
+from routers.competitions import router as competitions_router
 
 app = FastAPI()
 
@@ -31,3 +32,5 @@ app.include_router(
 )
 
 app.include_router(ad_ideas_router, prefix="/ad-ideas", tags=["ad-ideas"])
+
+app.include_router(competitions_router, prefix="/competitions", tags=["competitions"])
